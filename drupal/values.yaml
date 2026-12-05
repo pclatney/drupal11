@@ -71,7 +71,7 @@ usePasswordFiles: true
 ## @param image.debug Specify if debug logs should be enabled
 ##
 image:
-  registry: hub.docker.com
+  registry: docker.io
   repository: drupal
   tag: 11.4.14-php8.5-fpm-alpine3.24
   digest: ""
