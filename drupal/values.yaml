@@ -72,8 +72,8 @@ usePasswordFiles: true
 ##
 image:
   registry: docker.io
-  repository: drupal
-  tag: 11.4.14-php8.5-fpm-alpine3.24
+  repository: bitnamilegacy/drupal
+  tag: latest
   digest: ""
   ## Specify a imagePullPolicy
   ## ref: https://kubernetes.io/docs/concepts/containers/images/#pre-pulled-images
