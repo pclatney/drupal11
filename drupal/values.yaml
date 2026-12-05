@@ -71,9 +71,9 @@ usePasswordFiles: true
 ## @param image.debug Specify if debug logs should be enabled
 ##
 image:
-  registry: docker.io
-  repository: bitnamilegacy/drupal
-  tag: 11.2.3-debian-12-r1
+  registry: hub.docker.com
+  repository: drupal
+  tag: 11.4.14-php8.5-fpm-alpine3.24
   digest: ""
   ## Specify a imagePullPolicy
   ## ref: https://kubernetes.io/docs/concepts/containers/images/#pre-pulled-images
